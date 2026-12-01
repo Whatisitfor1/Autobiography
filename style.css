@@ -1,0 +1,215 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    animation: pageEnter 0.9s ease forwards;
+}
+
+
+.navbar
+   
+.intro {
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    filter: brightness(0.55);
+    background: rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+    z-index: 0;
+}
+
+.navbar {
+    width: 100%;
+    height: 75px;
+    margin: 0;
+    background: rgb(15, 12, 12);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+.icon{
+    width: 200px;
+    float: left;
+    height: 70px;
+}
+
+.logo{
+    color: #9fa1a1;
+    font-size: 35px;
+    font-family: "Times New Roman", Times;
+    padding-left: 20px;
+    float: left;
+    padding-top: 5px;
+}
+
+.menu{
+    width: 600px;
+    float: left;
+    height: 70px;
+    margin-left: 80px;
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 140px;
+    margin-top: 30px;
+    font-size: 16px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #8e989b;
+    font-family: "Times New Roman", Times;
+    transition: 0.4s ease-in-out;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+    color: #fff;
+}
+
+.profile {
+    position: absolute;
+    top: 100%;
+    right: 12%;
+    transform: translateY(50%);
+    z-index: 2;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.profile img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: 10px solid #8e989b;
+    object-fit: cover;
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.profile img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
+}
+
+.content {
+    width: 85%;
+    min-height: 80vh;
+    margin: 0 auto;
+    color: #fff;
+    position: relative;
+
+    display: flex;
+    align-items: left;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px
+}
+
+.intro {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.content h1 {
+    padding: 0;
+    margin-bottom: 20px;
+    font-family: "Times New Roman", Times;
+    font-size: 50px;
+    letter-spacing: 1.2px;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.content .par {
+    padding: 0;
+    margin: 0;
+    font-family: "Times New Roman", Times;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+    font-size: 18px;
+    text-align: left;
+}
+
+
+
+.cards {
+    width: 85%;
+    margin: 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+    padding: 5px;
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    width: 180px;
+    height: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.65);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    background: rgba(80, 80, 80, 0.8);
+    transform: translateY(-8px);
+}
+
+.intro1{
+    color: #ffffff;
+    font-size: 50px;
+    font-family: "Times New Roman", Times;
+    
+}
+
+.axle{
+    font-size: 150px;
+}
