@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autobiography</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+
+    <!-- Shared background video -->
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="VIDEO.mp4" type="video/mp4">
+    </video>
+
+    <!-- Shared navbar -->
+    <div class="navbar">
+      <div class="profile">
+        <img src="me.jpg" alt="My Profile Picture">
+      </div>
+      <div class="icon">
+        <h2 class="logo">Autobiography</h2>
+      </div>
+      <div class="menu">
+        <ul>
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#hobbies">HOBBIES</a></li>
+          <li><a href="#goals">GOALS</a></li>
+          <li><a href="Contact.html">CONTACT</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= HOME ================= -->
+    <div class="content page" id="home">
+      <div class="intro">
+        <h1>Welcome to</h1>
+        <h1>My Autobiography</h1>
+
+        <p class="par">
+          My name is Axel Cloud S. Del Rosario, I am 18 years old and this is my autobiography about myself.
+        </p>
+
+        <div class="cards">
+          <a href="#about" class="card">
+            <h2>ABOUT ME</h2>
+          </a>
+
+          <a href="#hobbies" class="card">
+            <h2>HOBBIES</h2>
+          </a>
+
+          <a href="#goals" class="card">
+            <h2>GOALS</h2>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <div class="content page" id="about">
+      <div class="intro">
+        <h1>About Me</h1>
+
+        <p class="par">
+          I am a 18 year old college student that lives in Tambo Paranaque City in the Philippines in pursue of my goal to be an IT Specialist and use my knowledge in skills that I
+          currently possess. I live a very simple and content life with pursue of achieving my goals and dreams to hopefully secure that quiet and content lifestyle by ensuring that
+          we can be secure financially with my family. I like to talk about a lot in gaming and has some interest with popular games like Minecraft. I am also a type of person to work
+          effeciently when in the proper workplace but also tend to do some lounging during breaks or at home. I also know how to cook and take care of my siblings whenever no one is
+          at home.
+        </p>
+      </div>
+    </div>
+
+    <!-- ================= HOBBIES ================= -->
+    <div class="content page" id="hobbies">
+      <p class="axle">My Hobbies</p>
+
+      <div class="intro1">
+        <div class="par1">
+          <ol>
+            <li>Playing Games</li>
+            <li>Singing</li>
+            <li>Sleeping</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= GOALS ================= -->
+    <div class="content page" id="goals">
+      <p class="axle">My Goals</p>
+
+      <div class="intro1">
+        <div class="par1">
+          <ol>
+            <li>To have a stable carreer</li>
+            <li>To support my family while also supporting my own</li>
+            <li>To be able to go abroad to Japan</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Shows one section at a time, based on the link clicked -->
+  <script>
+    function showPage() {
+      var id = location.hash.replace("#", "") || "home";
+      var pages = document.querySelectorAll(".page");
+      var found = false;
+
+      pages.forEach(function (p) {
+        if (p.id === id) found = true;
+      });
+      if (!found) id = "home";
+
+      pages.forEach(function (p) {
+        p.style.display = (p.id === id) ? "" : "none";
+      });
+      window.scrollTo(0, 0);
+    }
+
+    window.addEventListener("hashchange", showPage);
+    window.addEventListener("DOMContentLoaded", showPage);
+  </script>
+</body>
+</html>
